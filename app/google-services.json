@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707699699889",
+    "project_id": "assig8-1447f",
+    "storage_bucket": "assig8-1447f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707699699889:android:111b971e0f7490abdeb290",
+        "android_client_info": {
+          "package_name": "com.example.sharedshoppinglist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7SIGeD57SyVpf6HKh27j7Xt1-QOmMO1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
