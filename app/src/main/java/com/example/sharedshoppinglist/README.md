@@ -51,3 +51,17 @@ Anonymous authentication is used. Each authenticated user interacts with Firebas
     }
   }
 }
+
+
+## Firebase security rules:
+
+{
+  "rules": {
+    "items": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    }
+  }
+}
