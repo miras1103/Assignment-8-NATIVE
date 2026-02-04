@@ -41,7 +41,7 @@ class ShoppingRepository(private val uid: String) {
         dbRef.child(id).removeValue()
     }
     fun updateItem(id: String, newTitle: String) {
-        dbRef.child(id).child("title").setValue(newTitle)
+        dbRef.child(id).child("Title").setValue(newTitle)
     }
 
 }
